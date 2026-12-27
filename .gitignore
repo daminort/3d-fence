@@ -1,0 +1,6 @@
+/.idea
+/ai
+/backups
+/screenshots
+*.lock
+*.bak
